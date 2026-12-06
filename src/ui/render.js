@@ -1,13 +1,11 @@
 import { animeList } from "../data/state.js";
 
-
-// FUNCTION UNTUK MENAMPILKAN DAFTAR ANIME
+// Function untuk menampilkan daftar anime
 export function renderAnimeList() {
 
     const container = document.querySelector("#animeList");
 
     container.textContent = "";
-
 
     // Jika daftar anime kosong
     if (animeList.length === 0) {
@@ -20,7 +18,6 @@ export function renderAnimeList() {
 
         return;
     }
-
 
     // Membuat card setiap anime
    const animeCards = animeList.map(({ id, title, genre, episodes, status }) => {
@@ -60,12 +57,10 @@ export function renderAnimeList() {
     return card;
 });
 
-
     // Menampilkan semua card
     animeCards.forEach((card) => {
 
         container.appendChild(card);
 
     });
-
 }
