@@ -11,7 +11,6 @@ import {
 
 import { renderAnimeList } from "./ui/render.js";
 
-
 // Mengambil elemen HTML
 const form = document.querySelector("#animeForm");
 
@@ -25,12 +24,11 @@ const statusInput = document.querySelector("#status");
 
 const animeListContainer = document.querySelector("#animeList");
 
-
 // Menyimpan ID anime yang sedang diedit
 let editingId = null;
 
 
-// EVENT SUBMIT FORM
+// Event submit form
 form.addEventListener("submit", async (event) => {
 
     event.preventDefault();
@@ -51,7 +49,6 @@ form.addEventListener("submit", async (event) => {
     alert("Mohon isi semua data dengan benar!");
     return;
     }
-
 
     try {
     await simulateSave(animeData);
@@ -83,8 +80,7 @@ form.addEventListener("submit", async (event) => {
 }
 );
 
-
-// EVENT CLICK PADA DAFTAR ANIME
+// Event click pada daftar anime
 animeListContainer.addEventListener("click", (event) => {
 
     const button = event.target;
@@ -96,12 +92,10 @@ animeListContainer.addEventListener("click", (event) => {
         return;
     }
 
-
     // Mengambil ID dari card
     const card = button.parentElement;
 
     const id = Number(card.dataset.id);
-
 
     // Jika tombol Edit diklik
     if (action === "edit") {
@@ -131,7 +125,6 @@ animeListContainer.addEventListener("click", (event) => {
 
     }
 
-
     // Jika tombol Delete diklik
     if (action === "delete") {
 
@@ -152,7 +145,6 @@ animeListContainer.addEventListener("click", (event) => {
     }
 
 });
-
 
 // Menampilkan daftar anime saat halaman dibuka
 renderAnimeList();
