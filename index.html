@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Watchlist Manager</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Anime Watchlist Manager</h1>
+    <p class="subtitle">
+        All your favorite anime, organized in one place!
+    </p>
+
+    <section class="form-section">
+        <h2>Add Your Anime</h2>
+
+        <form id="animeForm">
+            <div class="form-group">
+                <label for="title">Anime Title</label>
+                <input type="text" id="title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="genre">Genre</label>
+                <select id="genre" required>
+                    <option value="">Choose Genre</option>
+                    <option value="Action">Action</option>
+                    <option value="Adventure">Adventure</option>
+                    <option value="Comedy">Comedy</option>
+                    <option value="Fantasy">Fantasy</option>
+                    <option value="Romance">Romance</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="episodes">Total Episodes</label>
+                <input type="number" id="episodes" min="1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="status">Watch Status</label>
+                <select id="status" required>
+                    <option value="">Choose Status</option>
+                    <option value="Plan to Watch">Plan to Watch</option>
+                    <option value="Watching">Watching</option>
+                    <option value="Completed">Completed</option>
+                    <option value="Dropped">Dropped</option>
+                </select>
+            </div>
+
+            <button type="submit">Tambah Anime</button>
+        </form>
+    </section>
+
+    <section class="list-section">
+        <h2>My Anime List</h2>
+        <div id="animeList"></div>
+    </section>
+</div>
+
+<script type="module" src="src/app.js"></script>
+
+</body>
+</html>
