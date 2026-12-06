@@ -1,12 +1,10 @@
-
 // Menyimpan seluruh data anime
 export let animeList = [];
 
 // Buat id
 let nextId = 1;
 
-
-// 1. FUNCTION UNTUK MENAMBAHKAN ANIME
+// Function untuk tambah anime
 export function addAnime(animeData) {
 
     const newAnime = {
@@ -19,8 +17,7 @@ export function addAnime(animeData) {
     return newAnime;
 }
 
-
-// 2. FUNCTION UNTUK MENCARI ANIME
+// Function untuk cari anime
 export function getAnime(id) {
 
     return animeList.find(
@@ -29,8 +26,7 @@ export function getAnime(id) {
 
 }
 
-
-// 3. FUNCTION UNTUK MENGEDIT ANIME
+// Function untuk edit anime
 export function updateAnime(id, updatedData) {
 
     const index = animeList.findIndex(
@@ -49,12 +45,10 @@ export function updateAnime(id, updatedData) {
     return true;
 }
 
-
-// 4. FUNCTION UNTUK MENGHAPUS ANIME
+// Function untuk hapus anime
 export function deleteAnime(id) {
 
     animeList = animeList.filter(
         (anime) => anime.id !== id
     );
-
 }
